@@ -1,0 +1,32 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: blue;
+  padding: 2rem 4rem;   /* 🔹 bigger navbar (more space) */
+}
+
+.logo-img {
+  height: 70px;        /* 🔹 bigger image */
+  width: 70px;
+  border-radius: 50%;  /* 🔹 makes it circular */
+  object-fit: cover;   /* 🔹 ensures image fits inside circle */
+  border: 3px solid white; /* 🔹 optional: white border around profile pic */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;           /* 🔹 more spacing between links */
+}
+
+.nav-links li a {
+  color: #fff;
+  font-size: 1.2rem;   /* 🔹 bigger font size */
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ffcc00;
+}
