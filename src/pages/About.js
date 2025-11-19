@@ -58,7 +58,7 @@ const About = () => {
               My dream is to become a <strong>Full-Stack Developer</strong> and later a{" "}
               <strong>Software Engineer</strong>.  
               I want to solve real-world problems in Africa, especially in{" "}
-              <strong>education</strong> and <strong>agriculture</strong>, and inspire more women in tech.
+              <strong>education</strong> and <strong>business</strong>, and inspire more women in tech.
             </p>
 
             {/* Call to Actions */}

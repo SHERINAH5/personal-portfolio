@@ -105,3 +105,66 @@
     grid-template-columns: 1fr;
   }
 }
+/* --- Enhanced Contact Info (only this section is restyled) --- */
+.contact-info {
+  background: #f9fafb;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.contact-info:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.contact-info h2 {
+  color: #222;
+  font-weight: 600;
+  border-bottom: 3px solid #0073e6;
+  display: inline-block;
+  padding-bottom: 6px;
+  margin-bottom: 1.2rem;
+}
+
+.contact-info p {
+  font-size: 1.05rem;
+  color: #333;
+  margin: 12px 0;
+}
+
+.contact-info a {
+  color: #0073e6;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+  color: #005bb5;
+}
+
+/* --- Social Icons inside Contact Info --- */
+.contact-info .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 1.5rem;
+}
+
+.contact-info .social-icons a {
+  color: #555;
+  background: #fff;
+  padding: 12px;
+  border-radius: 50%;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.contact-info .social-icons a:hover {
+  background: #0073e6;
+  color: #fff;
+  transform: scale(1.1);
+}
+
